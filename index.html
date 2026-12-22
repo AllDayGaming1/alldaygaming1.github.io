@@ -624,42 +624,6 @@
       font-size: 0.95rem;
     }
 
-    .email-box {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      padding: 10px 14px 10px 18px;
-      border-radius: 12px;
-      background: rgba(0, 0, 0, 0.35);
-      border: 1px solid var(--border-subtle);
-      margin-bottom: 22px;
-      max-width: 100%;
-      flex-wrap: wrap;
-      justify-content: center;
-    }
-
-    .email-address {
-      font-weight: 600;
-      color: var(--text-primary);
-      font-size: 0.98rem;
-      word-break: break-all;
-    }
-
-    .btn-copy {
-      padding: 7px 13px;
-      border-radius: 8px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--gold-light);
-      background: rgba(212, 175, 99, 0.14);
-      border: 1px solid var(--border-gold);
-      transition: background 0.2s ease;
-    }
-
-    .btn-copy:hover {
-      background: rgba(212, 175, 99, 0.25);
-    }
-
     .support-note {
       font-size: 0.84rem !important;
       color: var(--text-muted) !important;
@@ -698,30 +662,25 @@
     .mobile-socials {
       display: flex;
       align-items: center;
-      gap: 10px;
-      padding: 8px 0 4px;
+      justify-content: center;
+      gap: 12px;
+      padding: 10px 0 4px;
       margin-top: 2px;
       border-top: 1px solid var(--border-subtle);
     }
 
-    .mobile-socials a {
-      flex: 1;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 10px 12px;
-      border-radius: 10px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border-subtle);
-      font-size: 0.88rem;
-      color: var(--text-secondary);
+    .mobile-menu .mobile-socials a.social-icon-btn {
+      width: 42px;
+      height: 42px;
+      padding: 0;
+      border-radius: 50%;
+      border-color: var(--border-gold);
     }
 
-    .mobile-socials a:hover {
+    .mobile-menu .mobile-socials a.social-icon-btn:hover {
+      background: rgba(212, 175, 99, 0.14);
       border-color: var(--border-gold-strong);
       color: var(--gold-light);
-      background: rgba(212, 175, 99, 0.12);
     }
 
     .support-socials {
@@ -742,38 +701,18 @@
       color: var(--gold);
     }
 
-    .social-pills {
+    .support-social-icons {
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: center;
-      gap: 12px;
+      gap: 14px;
     }
 
-    .social-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 10px 18px;
-      border-radius: 999px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--text-primary);
-      background: rgba(255, 255, 255, 0.045);
-      border: 1px solid var(--border-gold);
-      transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .social-pill svg {
+    .support-social-icons .social-icon-btn {
+      width: 44px;
+      height: 44px;
       color: var(--gold-light);
-      flex-shrink: 0;
-    }
-
-    .social-pill:hover {
-      color: var(--gold-light);
-      background: rgba(212, 175, 99, 0.14);
-      border-color: var(--border-gold-strong);
-      transform: translateY(-2px);
+      border-color: var(--border-gold);
     }
 
     .footer-socials {
@@ -789,9 +728,7 @@
       border-color: var(--border-gold);
     }
 
-    .social-icon-btn:focus-visible,
-    .social-pill:focus-visible,
-    .mobile-socials a:focus-visible {
+    .social-icon-btn:focus-visible {
       outline: 2px solid var(--gold-light);
       outline-offset: 2px;
     }
@@ -920,31 +857,6 @@
       gap: 10px;
     }
 
-    /* Toast */
-    .toast {
-      position: fixed;
-      left: 50%;
-      bottom: 24px;
-      transform: translate(-50%, 20px);
-      background: #1b1e2b;
-      color: var(--gold-light);
-      border: 1px solid var(--border-gold-strong);
-      padding: 11px 18px;
-      border-radius: 999px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.25s ease, transform 0.25s ease;
-      z-index: 120;
-    }
-
-    .toast.show {
-      opacity: 1;
-      transform: translate(-50%, 0);
-    }
-
     /* Responsive */
     @media (max-width: 880px) {
       .game-card {
@@ -1018,10 +930,10 @@
           <a class="nav-item" href="#support">Support</a>
           <a class="nav-item js-privacy-link" href="https://alldaygaming1.github.io/privacy.html" target="_blank" rel="noopener noreferrer">Privacy</a>
           <div class="nav-socials" aria-label="Social media">
-            <a class="social-icon-btn js-instagram-link" href="https://www.instagram.com/all_daygaming/" target="_blank" rel="noopener noreferrer" aria-label="Follow All Day Gaming on Instagram (@all_daygaming)" title="Instagram — @all_daygaming">
+            <a class="social-icon-btn js-instagram-link" href="https://www.instagram.com/all_daygaming/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
             </a>
-            <a class="social-icon-btn js-x-link" href="https://x.com/AllDayGaming_" target="_blank" rel="noopener noreferrer" aria-label="Follow All Day Gaming on X (@AllDayGaming_)" title="X — @AllDayGaming_">
+            <a class="social-icon-btn js-x-link" href="https://x.com/AllDayGaming_" target="_blank" rel="noopener noreferrer" aria-label="X">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
           </div>
@@ -1041,14 +953,12 @@
         <a href="#about">About</a>
         <a href="#support">Support</a>
         <a class="js-privacy-link" href="https://alldaygaming1.github.io/privacy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
-        <div class="mobile-socials">
-          <a class="js-instagram-link" href="https://www.instagram.com/all_daygaming/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @all_daygaming">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-            <span>Instagram</span>
+        <div class="mobile-socials" aria-label="Social media">
+          <a class="social-icon-btn js-instagram-link" href="https://www.instagram.com/all_daygaming/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
           </a>
-          <a class="js-x-link" href="https://x.com/AllDayGaming_" target="_blank" rel="noopener noreferrer" aria-label="X @AllDayGaming_">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            <span>X</span>
+          <a class="social-icon-btn js-x-link" href="https://x.com/AllDayGaming_" target="_blank" rel="noopener noreferrer" aria-label="X">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
           </a>
         </div>
         <a class="nav-cta js-play-link" href="https://play.google.com/store/apps/details?id=com.alldaygaming.mahajong" target="_blank" rel="noopener noreferrer">Get on Google Play</a>
@@ -1192,11 +1102,6 @@
               Found a bug, have a suggestion, or need help with Save Backup codes? Reach out to our studio support inbox or message us from the in-game <strong>Support</strong> menu.
             </p>
 
-            <div class="email-box">
-              <span class="email-address js-email-text">alldaygaming@myyahoo.com</span>
-              <button type="button" class="btn-copy" id="copy-email-btn">Copy Email</button>
-            </div>
-
             <div class="hero-actions">
               <a class="btn-primary js-email-link" href="mailto:alldaygaming@myyahoo.com?subject=Mahajong%20Dark%20Elegance%20Support">
                 <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
@@ -1209,14 +1114,12 @@
 
             <div class="support-socials">
               <span class="support-socials-label">Follow Us</span>
-              <div class="social-pills">
-                <a class="social-pill js-instagram-link" href="https://www.instagram.com/all_daygaming/" target="_blank" rel="noopener noreferrer" aria-label="Follow All Day Gaming on Instagram (@all_daygaming)">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                  <span class="js-instagram-handle">@all_daygaming</span>
+              <div class="support-social-icons" aria-label="Social media">
+                <a class="social-icon-btn js-instagram-link" href="https://www.instagram.com/all_daygaming/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
                 </a>
-                <a class="social-pill js-x-link" href="https://x.com/AllDayGaming_" target="_blank" rel="noopener noreferrer" aria-label="Follow All Day Gaming on X (@AllDayGaming_)">
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-                  <span class="js-x-handle">@AllDayGaming_</span>
+                <a class="social-icon-btn js-x-link" href="https://x.com/AllDayGaming_" target="_blank" rel="noopener noreferrer" aria-label="X">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
                 </a>
               </div>
             </div>
@@ -1248,10 +1151,10 @@
         </div>
 
         <div class="footer-socials" aria-label="Follow All Day Gaming">
-          <a class="social-icon-btn js-instagram-link" href="https://www.instagram.com/all_daygaming/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (@all_daygaming)" title="Instagram — @all_daygaming">
+          <a class="social-icon-btn js-instagram-link" href="https://www.instagram.com/all_daygaming/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
           </a>
-          <a class="social-icon-btn js-x-link" href="https://x.com/AllDayGaming_" target="_blank" rel="noopener noreferrer" aria-label="X (@AllDayGaming_)" title="X — @AllDayGaming_">
+          <a class="social-icon-btn js-x-link" href="https://x.com/AllDayGaming_" target="_blank" rel="noopener noreferrer" aria-label="X">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
           </a>
         </div>
@@ -1289,8 +1192,6 @@
     </div>
   </div>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
   <script>
     // =========================================================================
     // EASY SITE SETTINGS — edit these values anytime without touching the HTML
@@ -1302,9 +1203,7 @@
       privacyPolicyUrl: "https://alldaygaming1.github.io/privacy.html",
       supportEmail: "alldaygaming@myyahoo.com",
       instagramUrl: "https://www.instagram.com/all_daygaming/",
-      instagramHandle: "@all_daygaming",
-      xUrl: "https://x.com/AllDayGaming_",
-      xHandle: "@AllDayGaming_"
+      xUrl: "https://x.com/AllDayGaming_"
     };
 
     // Apply config across the page
@@ -1322,15 +1221,6 @@
     });
     document.querySelectorAll(".js-x-link").forEach(function (el) {
       el.href = SITE_CONFIG.xUrl;
-    });
-    document.querySelectorAll(".js-instagram-handle").forEach(function (el) {
-      el.textContent = SITE_CONFIG.instagramHandle;
-    });
-    document.querySelectorAll(".js-x-handle").forEach(function (el) {
-      el.textContent = SITE_CONFIG.xHandle;
-    });
-    document.querySelectorAll(".js-email-text").forEach(function (el) {
-      el.textContent = SITE_CONFIG.supportEmail;
     });
     document.querySelectorAll(".js-email-link").forEach(function (el) {
       el.href = "mailto:" + SITE_CONFIG.supportEmail + "?subject=" + encodeURIComponent("Mahajong Dark Elegance Support");
@@ -1357,47 +1247,6 @@
           mobileMenu.classList.remove("open");
           menuToggle.setAttribute("aria-expanded", "false");
         });
-      });
-    }
-
-    // Toast helper
-    var toastTimer = null;
-    function showToast(msg) {
-      var toast = document.getElementById("toast");
-      if (!toast) return;
-      toast.textContent = msg;
-      toast.classList.add("show");
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(function () {
-        toast.classList.remove("show");
-      }, 2400);
-    }
-
-    // Copy email button
-    var copyBtn = document.getElementById("copy-email-btn");
-    if (copyBtn) {
-      copyBtn.addEventListener("click", function () {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(SITE_CONFIG.supportEmail).then(function () {
-            showToast("Support email copied!");
-          }).catch(function () {
-            showToast("Copy failed — tap the email address.");
-          });
-        } else {
-          var ta = document.createElement("textarea");
-          ta.value = SITE_CONFIG.supportEmail;
-          ta.style.position = "fixed";
-          ta.style.opacity = "0";
-          document.body.appendChild(ta);
-          ta.select();
-          try {
-            document.execCommand("copy");
-            showToast("Support email copied!");
-          } catch (e) {
-            showToast("Copy failed — tap the email address.");
-          }
-          document.body.removeChild(ta);
-        }
       });
     }
 
