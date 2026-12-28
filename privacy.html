@@ -209,13 +209,13 @@
             <div class="meta-bar">
                 <span><strong>Developer:</strong> All Day Gaming&trade;</span>
                 <span><strong>Package:</strong> com.alldaygaming.mahajong</span>
-                <span><strong>Effective Date:</strong> November 30, 2026</span>
+                <span><strong>Effective Date:</strong> December 28, 2026</span>
             </div>
         </header>
 
         <main>
             <div class="summary-box">
-                <strong>Privacy Summary:</strong> <em>Mahajong Dark Elegance&trade;</em> does not require user accounts or logins, and all gameplay progress is saved locally on your device. When your device is online, the app uses <strong>Google AdMob</strong> to display advertisements and <strong>Formspree</strong> only if you voluntarily submit a message through the in-app Support menu. All off-device data is encrypted in transit via HTTPS/TLS.
+                <strong>Privacy Summary:</strong> <em>Mahajong Dark Elegance&trade;</em> does not require user accounts or logins, and all gameplay progress is saved locally on your device. When your device is online, the app uses <strong>Google AdMob</strong> and its mediated bidding partner <strong>Unity Ads</strong> to display advertisements, and <strong>Formspree</strong> only if you voluntarily submit a message through the in-app Support menu. All off-device data is encrypted in transit via HTTPS/TLS.
             </div>
 
             <section id="introduction">
@@ -249,15 +249,22 @@
                                 <td><strong>Location</strong><br>Approximate location</td>
                                 <td>Collected &amp; Shared</td>
                                 <td>Required</td>
-                                <td>Advertising or marketing; Analytics; Fraud prevention, security, and compliance</td>
-                                <td>Google AdMob SDK (inferred from IP address)</td>
+                                <td>Advertising or marketing; Analytics; App functionality; Fraud prevention, security, and compliance</td>
+                                <td>Google AdMob SDK &amp; Unity Ads SDK (inferred from IP address)</td>
                             </tr>
                             <tr>
                                 <td><strong>App activity</strong><br>App interactions</td>
                                 <td>Collected &amp; Shared</td>
                                 <td>Required</td>
                                 <td>Advertising or marketing; Analytics; Fraud prevention, security, and compliance</td>
-                                <td>Google AdMob SDK (app launches, taps, ad views)</td>
+                                <td>Google AdMob SDK &amp; Unity Ads SDK (app launches, taps, ad views, and ad clicks; Unity Ads records interactions during the ad experience, not during gameplay)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>App activity</strong><br>Other actions</td>
+                                <td>Collected &amp; Shared</td>
+                                <td>Required</td>
+                                <td>Advertising or marketing; Analytics; Fraud prevention, security, and compliance</td>
+                                <td>Unity Ads SDK (app usage times to measure retention and serve relevant ads)</td>
                             </tr>
                             <tr>
                                 <td><strong>App info and performance</strong><br>Crash logs</td>
@@ -270,15 +277,22 @@
                                 <td><strong>App info and performance</strong><br>Diagnostics</td>
                                 <td>Collected &amp; Shared</td>
                                 <td>Required</td>
-                                <td>Advertising or marketing; Analytics; Fraud prevention, security, and compliance</td>
-                                <td>Google AdMob SDK (launch time, hang rate, energy usage)</td>
+                                <td>Advertising or marketing; Analytics; App functionality; Fraud prevention, security, and compliance</td>
+                                <td>Google AdMob SDK &amp; Unity Ads SDK (launch time, hang rate, energy usage, SDK initialization, and diagnostic logs)</td>
                             </tr>
                             <tr>
                                 <td><strong>Device or other IDs</strong><br>Device or other IDs</td>
                                 <td>Collected &amp; Shared</td>
                                 <td>Required</td>
-                                <td>Advertising or marketing; Analytics; Fraud prevention, security, and compliance</td>
-                                <td>Google AdMob SDK (Android Advertising ID, App Set ID)</td>
+                                <td>Advertising or marketing; Analytics; App functionality; Fraud prevention, security, and compliance</td>
+                                <td>Google AdMob SDK &amp; Unity Ads SDK (Android Advertising ID, App Set ID)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Personal info</strong><br>User IDs (personal identifiers)</td>
+                                <td>Collected &amp; Shared</td>
+                                <td>Required</td>
+                                <td>App functionality</td>
+                                <td>Unity Ads SDK (SDK-level identifiers; the App itself does not require accounts or logins)</td>
                             </tr>
                             <tr>
                                 <td><strong>Personal info</strong><br>Email address</td>
@@ -300,14 +314,17 @@
                 <p>
                     None of the data listed above is processed ephemerally; it is retained by the respective provider or by us only for as long as needed to fulfill the stated purposes (ad delivery, fraud prevention, analytics, or responding to your support message).
                 </p>
+                <p>
+                    <em>Note on in-app purchases:</em> Unity's general SDK documentation also lists purchase history for apps that process in-app purchases; <em>Mahajong Dark Elegance&trade;</em> does not offer in-app purchases.
+                </p>
             </section>
 
             <section id="third-party-services">
                 <h2>3. Third-Party Services &amp; SDKs</h2>
 
-                <h3>A. Google AdMob (Advertising)</h3>
+                <h3>A. Google AdMob (Advertising &amp; Mediation)</h3>
                 <p>
-                    To keep <em>Mahajong Dark Elegance&trade;</em> free to play, we display interstitial and optional rewarded video advertisements using the <strong>Google Mobile Ads (AdMob) SDK</strong>. AdMob automatically collects and shares the Android Advertising ID (AAID), App Set ID, approximate location (derived from IP address), app interactions, crash logs, and performance diagnostics for advertising, analytics, and fraud prevention.
+                    To keep <em>Mahajong Dark Elegance&trade;</em> free to play, we display interstitial and optional rewarded video advertisements using the <strong>Google Mobile Ads (AdMob) SDK</strong>, which also serves as our mediation platform for <strong>Unity Ads</strong> (via SDK bidding). AdMob automatically collects and shares the Android Advertising ID (AAID), App Set ID, approximate location (derived from IP address), app interactions, crash logs, and performance diagnostics for advertising, analytics, and fraud prevention.
                 </p>
                 <ul>
                     <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
@@ -315,7 +332,16 @@
                     <li>Manage Google Ad Settings: <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">https://adssettings.google.com/</a></li>
                 </ul>
 
-                <h3>B. Formspree (Support &amp; Bug Reports)</h3>
+                <h3>B. Unity Ads (Mediated Advertising Partner)</h3>
+                <p>
+                    Through AdMob Mediation, we partner with <strong>Unity Ads</strong> (operated by Unity Technologies) to serve interstitial and optional rewarded video ads. To deliver ads, limit frequency, measure performance and retention, and prevent fraud, the Unity Ads SDK may automatically collect and share device information (such as device model, operating system version, language, and network connection type), device or advertising identifiers (such as AAID and App Set ID), SDK-level personal identifiers, approximate location (derived from IP address), ad interaction data (views, clicks, and taps within the ad experience), app usage times, and SDK diagnostics. Unity Ads processes this data under its own privacy policy.
+                </p>
+                <ul>
+                    <li>Unity Privacy Policy: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/legal/privacy-policy</a></li>
+                    <li>Unity Ads Google Play Data Safety Guide: <a href="https://docs.unity.com/en-us/grow/ads/privacy/google-data-safety" target="_blank" rel="noopener noreferrer">https://docs.unity.com/en-us/grow/ads/privacy/google-data-safety</a></li>
+                </ul>
+
+                <h3>C. Formspree (Support &amp; Bug Reports)</h3>
                 <p>
                     If you choose to contact us through the in-app <strong>Support</strong> menu, your message type, message text, app version, and optional email address are transmitted securely via <strong>Formspree</strong>, which acts strictly as a service provider delivering your submission to our developer inbox. We use this information solely to read feedback, investigate bug reports, and reply if you provided an email address. We do not share support submissions with third parties for marketing or advertising.
                 </p>
@@ -323,7 +349,7 @@
                     <li>Formspree Privacy Policy: <a href="https://formspree.io/legal/privacy-policy" target="_blank" rel="noopener noreferrer">https://formspree.io/legal/privacy-policy</a></li>
                 </ul>
 
-                <h3>C. In-App Update Checks</h3>
+                <h3>D. In-App Update Checks</h3>
                 <p>
                     When your device has an internet connection, the App performs a lightweight HTTPS request to our GitHub Pages version file (<code>alldaygaming1.github.io/mahajong-dark-elegance/version.json</code>) solely to check whether a newer release is available. This request does not transmit your gameplay progress, profile name, or email address.
                 </p>
@@ -349,7 +375,7 @@
                 <h2>5. Accounts, Security &amp; Encryption</h2>
                 <ul>
                     <li><strong>No User Accounts:</strong> The App does not support account creation, sign-in, or cloud user profiles.</li>
-                    <li><strong>Encryption in Transit:</strong> All data transmitted off-device by Google AdMob, Formspree, and our update checker is encrypted in transit using industry-standard HTTPS/TLS encryption.</li>
+                    <li><strong>Encryption in Transit:</strong> All data transmitted off-device by Google AdMob, Unity Ads, Formspree, and our update checker is encrypted in transit using industry-standard HTTPS/TLS encryption.</li>
                     <li><strong>Security:</strong> While we rely on reputable, encrypted third-party infrastructure, no method of electronic transmission or storage is 100% secure.</li>
                 </ul>
             </section>
@@ -358,6 +384,7 @@
                 <h2>6. Your Privacy Choices &amp; Data Deletion</h2>
                 <ul>
                     <li><strong>Reset or Delete Your Advertising ID:</strong> On Android, you can opt out of ad personalization or delete/reset your Advertising ID at any time via <em>Settings &rarr; Google &rarr; Ads</em> (or <em>Settings &rarr; Privacy &rarr; Ads</em>).</li>
+                    <li><strong>Unity Ads Privacy &amp; Data Deletion:</strong> For Unity Ads specifically, you can tap the privacy icon displayed inside a Unity ad to review or manage your privacy choices, or follow the instructions in the <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a> to request deletion of data held by Unity.</li>
                     <li><strong>Delete Local Game Data:</strong> You can erase all locally stored game progress at any time via your device's <em>App Info &rarr; Storage &rarr; Clear storage</em> or by uninstalling the App.</li>
                     <li><strong>Support Messages:</strong> Submitting feedback or an email address through the Support menu is completely optional. Because the App has no user accounts, there is no in-app account deletion system; however, if you previously emailed us or submitted a support message and would like us to delete that correspondence, contact us using the details below and we will delete it promptly.</li>
                 </ul>
