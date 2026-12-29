@@ -1011,7 +1011,7 @@
               <div class="game-badges">
                 <span class="badge live">● Live on Google Play</span>
                 <span class="badge gold">Android · Offline</span>
-                <span class="badge">v<span class="js-version">1.1.10</span></span>
+                <span class="badge">v<span class="js-version">1.1.12</span></span>
               </div>
 
               <h3>Mahajong Dark Elegance</h3>
@@ -1043,7 +1043,7 @@
                   <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.33V3.144c0-.518.227-.99.609-1.33zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg>
                   Download Now
                 </a>
-                <button type="button" class="btn-secondary" id="open-changelog">What's New in v<span class="js-version">1.1.10</span></button>
+                <button type="button" class="btn-secondary" id="open-changelog">What's New in v<span class="js-version">1.1.12</span></button>
               </div>
             </div>
           </article>
@@ -1171,19 +1171,28 @@
   <div class="modal-backdrop" id="changelog-modal" role="dialog" aria-modal="true" aria-labelledby="changelog-title">
     <div class="modal-dialog">
       <div class="modal-head">
-        <h3 id="changelog-title">What's New in v<span class="js-version">1.1.10</span></h3>
+        <h3 id="changelog-title">What's New in v<span class="js-version">1.1.12</span></h3>
         <button type="button" class="modal-close" id="close-changelog" aria-label="Close">&times;</button>
       </div>
       <ul class="changelog-list">
-        <li>Fixed an issue where a title bar could appear at the top of the screen on some Android devices.</li>
+        <li>Sharper HD Tiles: All 105 tile designs are now uniformly sized for crisp, edge-to-edge framing, faster loading, and smoother performance.</li>
+        <li>Clearer Hints: Brighter pulsing gold-and-white borders make hints easier to spot on darker tiles.</li>
+        <li>Extended Combos: Longer combo windows on Hard and Challenge levels.</li>
+        <li>Pinned Close Button: Menu headers and close (&times;) buttons stay visible while scrolling.</li>
+        <li>Refreshed app icon, better Wi-Fi detection, ad stability, and updated legal terms.</li>
       </ul>
-      <p class="changelog-sub">Recent Highlights (v1.1.9)</p>
+      <p class="changelog-sub">Recent Highlights (v1.1.11)</p>
       <ul class="changelog-list">
+        <li>Improved tap responsiveness after ads and on board start, preventing delayed or queued tile taps.</li>
+        <li>Fixed floating combo text clipping near screen edges.</li>
+        <li>Updated ad-loading reliability and build optimization for smoother performance.</li>
+      </ul>
+      <p class="changelog-sub">Earlier Updates (v1.1.9 – v1.1.10)</p>
+      <ul class="changelog-list">
+        <li>Fixed an issue where a title bar could appear at the top of the screen on some Android devices (v1.1.10).</li>
         <li>Rebalanced 5-tier difficulty with a Challenge stage every 5th level and greater tile variety.</li>
-        <li>Added fullscreen display with edge-to-edge cutout support.</li>
-        <li>Restored richer falling cherry-blossom petals on menu screens.</li>
-        <li>Fixed circular HD profile frame alignment and rebalanced Store pricing (existing items kept).</li>
-        <li>Lower memory use, smoother level transitions, and improved ad loading and screen wake behavior.</li>
+        <li>Added fullscreen display with edge-to-edge cutout support and richer falling cherry-blossom petals on menus.</li>
+        <li>Fixed circular HD profile frame alignment, rebalanced Store pricing (existing items kept), and lowered memory use.</li>
       </ul>
       <div class="modal-foot">
         <button type="button" class="btn-secondary" id="close-changelog-btn">Close</button>
@@ -1197,7 +1206,7 @@
     // EASY SITE SETTINGS — edit these values anytime without touching the HTML
     // =========================================================================
     const SITE_CONFIG = {
-      latestVersion: "1.1.10",
+      latestVersion: "1.1.12",
       playStoreUrl: "https://play.google.com/store/apps/details?id=com.alldaygaming.mahajong",
       // Official Privacy Policy URL (matches Play Console & in-game link)
       privacyPolicyUrl: "https://alldaygaming1.github.io/privacy.html",
